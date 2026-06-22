@@ -145,7 +145,7 @@ def generate_qualitative_analysis(responses):
     2. Make a short analysis of these responses.
        Include strengths and weaknesses.
 
-    2. Make a short summary of recommendations based from the responses.
+    3. Make a short summary of recommendations based from the responses.
 
     Format:
 
