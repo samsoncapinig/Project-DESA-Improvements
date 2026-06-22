@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+google-generativeai
+openpyxl
+reportlab
+docxtpl
+python-pptx
